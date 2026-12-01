@@ -1,16 +1,28 @@
 name: Release
 
-# Push a tag like v0.7.0 to build the track from its sources with the Top Race Editor (its release's app, EDITOR_VERSION):
-# techspeed_fueltech_velopark_ac.7z for Assetto Corsa (for overtake.gg), techspeed_fueltech_velopark_beamng.zip for
-# BeamNG.drive and techspeed_fueltech_velopark_rf2.7z for rFactor 2 (its location, for ModDev's Locations), attached to
-# a GitHub release with that version's CHANGELOG section as the release notes. Run by hand (Actions, Release, Run
-# workflow): the same build, its archives kept as the run's artifact only.
+# Builds the track from its sources with the Top Race Editor (its release's app, EDITOR_VERSION), on main and on releases
+# only: techspeed_fueltech_velopark_ac.7z for Assetto Corsa (for overtake.gg), techspeed_fueltech_velopark_beamng.zip for
+# BeamNG.drive and techspeed_fueltech_velopark_rf2.7z for rFactor 2 (its location, for ModDev's Locations).
+#
+# A tag like v0.7.0 pushed, of a commit on main: the archives attached to a GitHub release, with that version's CHANGELOG
+# section as its notes. A push to main that changes the track, or run by hand on main (Actions, Release, Run workflow): the
+# same build, its archives kept as the run's artifact only. A main commit with a release's tag is built by its tag alone.
 
 on:
   push:
+    branches: [main]
     tags:
       - 'v*.*.*'
+    # (of main's pushes; a tag is built whatever it changed)
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - '.gitignore'
   workflow_dispatch:
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type != 'tag' }}
 
 permissions:
   contents: write
@@ -20,7 +32,42 @@ env:
   EDITOR_VERSION: v0.2.0
 
 jobs:
+  # whether there is anything to build: on main and on releases only
+  wanted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      build: ${{ steps.wanted.outputs.build }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: wanted
+        run: |
+          set -e
+          build=false
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            git fetch -q origin main
+            git merge-base --is-ancestor "$GITHUB_SHA" origin/main \
+              || { echo "$GITHUB_REF_NAME is not on main: merge it first"; exit 1; }
+            build=true
+          elif [ "$GITHUB_REF" = refs/heads/main ]; then
+            git fetch -q --tags --force origin
+            if [ -n "$(git tag --points-at "$GITHUB_SHA" 'v*.*.*')" ] && [ "$GITHUB_EVENT_NAME" = push ]; then
+              echo "a release: built by its tag"
+            else
+              build=true
+            fi
+          else
+            echo "$GITHUB_REF: built on main and on releases only"
+          fi
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+
   release:
+    needs: wanted
+    if: needs.wanted.outputs.build == 'true'
     # (the editor's app is Windows')
     runs-on: windows-latest
     timeout-minutes: 120
@@ -30,8 +77,19 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@v4
+
+      # (the Git LFS files from the cache where they have not changed, to spare the LFS bandwidth)
+      - name: List the Git LFS files
+        run: git lfs ls-files --long | cut -d ' ' -f1 | sort > .lfs-assets-id
+
+      - uses: actions/cache@v4
         with:
-          lfs: true
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-assets-id') }}
+          restore-keys: lfs-
+
+      - name: Fetch the Git LFS files
+        run: git lfs pull
 
       - name: Check the version
         if: github.ref_type == 'tag'
