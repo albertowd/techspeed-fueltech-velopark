@@ -1,5 +1,15 @@
 {
  "version": 1,
+ "night": {
+  "lights": [
+   20.0,
+   12.0
+  ],
+  "materials": [
+   16.0,
+   4.0
+  ]
+ },
  "series": {
   "Pole flood beams": {
    "colour": [
@@ -71,6 +81,28 @@
      "RANGE_GRADIENT_OFFSET": 0.5,
      "FADE_AT": 600,
      "FADE_SMOOTH": 60,
+     "DIFFUSE_CONCENTRATION": 0.35,
+     "SINGLE_FREQUENCY": 0.3,
+     "SHADOWS": 0
+    }
+   }
+  },
+  "Eave floods": {
+   "colour": [
+    1.0,
+    0.95,
+    0.86
+   ],
+   "strength": 0.7,
+   "range": 24.0,
+   "spot": 140.0,
+   "sharpness": 0.3,
+   "night_only": true,
+   "targets": {
+    "ac": {
+     "RANGE_GRADIENT_OFFSET": 0.5,
+     "FADE_AT": 400,
+     "FADE_SMOOTH": 50,
      "DIFFUSE_CONCENTRATION": 0.35,
      "SINGLE_FREQUENCY": 0.3,
      "SHADOWS": 0

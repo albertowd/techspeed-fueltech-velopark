@@ -1,6 +1,6 @@
 # Techspeed FuelTech Velopark
 
-Version 0.8.1, by Alberto Wollmann Dietrich.
+Version 0.8.5, by Alberto Wollmann Dietrich.
 
 The Techspeed FuelTech Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts, for Assetto Corsa, BeamNG.drive and rFactor 2.
 

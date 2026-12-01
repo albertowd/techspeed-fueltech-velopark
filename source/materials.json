@@ -1192,8 +1192,7 @@
     1,
     1
    ],
-   "glow_strength": 0.094,
-   "night_only": true
+   "glow_strength": 0.19
   },
   "GantryFlag": {
    "colour": "StartLamp.png",
@@ -1637,6 +1636,103 @@
    },
    "surface": "rumble",
    "covers_grass": true
+  },
+  "HotlapFlood": {
+   "colour": "HOTLAP_flood.png",
+   "alpha": "opaque",
+   "targets": {
+    "ac": {
+     "shader": "ksPerPixel",
+     "blend": 0,
+     "alpha_tested": 0,
+     "depth_mode": 0,
+     "props": [
+      [
+       "ksAmbient",
+       0.35
+      ],
+      [
+       "ksDiffuse",
+       0.6
+      ],
+      [
+       "ksSpecular",
+       0.5
+      ],
+      [
+       "ksSpecularEXP",
+       60.0
+      ],
+      [
+       "ksEmissive",
+       0.0
+      ],
+      [
+       "ksAlphaRef",
+       1.0
+      ]
+     ],
+     "textures": [
+      [
+       "txDiffuse",
+       0,
+       "HOTLAP_flood.dds"
+      ]
+     ]
+    }
+   },
+   "glow": [
+    1,
+    0.95,
+    0.86
+   ],
+   "glow_strength": 0.6,
+   "night_only": true
+  },
+  "HotlapGutter": {
+   "colour": "HOTLAP_gutter.png",
+   "alpha": "opaque",
+   "targets": {
+    "ac": {
+     "shader": "ksPerPixel",
+     "blend": 0,
+     "alpha_tested": 0,
+     "depth_mode": 0,
+     "props": [
+      [
+       "ksAmbient",
+       0.3
+      ],
+      [
+       "ksDiffuse",
+       0.6
+      ],
+      [
+       "ksSpecular",
+       0.2
+      ],
+      [
+       "ksSpecularEXP",
+       25.0
+      ],
+      [
+       "ksEmissive",
+       0.0
+      ],
+      [
+       "ksAlphaRef",
+       1.0
+      ]
+     ],
+     "textures": [
+      [
+       "txDiffuse",
+       0,
+       "HOTLAP_gutter.dds"
+      ]
+     ]
+    }
+   }
   },
   "KerbRamp": {
    "colour": "kerb_ramp.png",
@@ -2221,8 +2317,7 @@
     1,
     1
    ],
-   "glow_strength": 0.094,
-   "night_only": true
+   "glow_strength": 0.19
   },
   "OutGlass": {
    "colour": "OUT_glass.png",

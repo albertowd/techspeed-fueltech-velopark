@@ -246,6 +246,9 @@ The light series, and the lights and screens that aren't part of a catalogue mod
   face unless one says otherwise; `night_only`, lit only at night. Its `targets` hold what a game needs beyond
   that (AC's: the Custom Shaders Patch's own keys, as written).
 - A light: its `series`, where it is (`at`), and `facing` if it faces its own way.
+- `night`: when the lights come on, by the sun's height in degrees: `"lights": [18, 12]` (the lights and the
+  glowing materials start to come on at 18 and are all on at 12) and `"materials": [12, 2]` (the materials' night
+  response). Only AC's build reads it; left out, all of it comes on at once at 2.
 - A screen: its `material` (the mesh it's drawn on), what it `shows`, its size in `pixels`, the `area` drawn
   on (x, y, width, height; all of it if left out), its `background`, and the `data` it shows, if any. A game
   without a way to draw it shows the material's texture as painted. What each `shows` is:

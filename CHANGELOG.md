@@ -1,11 +1,22 @@
 # Changelog
 
-## 0.8.1
+## 0.8.5
 
 - No small steps where two roads meet.
 - Bends keep the dip on their inside where another road joins them.
 - Only the digits on the fuel station sign light up at night.
+- No notch in the kerb of the S at the end of the 1000's top straight.
+- Grid slots and pit boxes have their numbers painted in front of them.
+- Pole position on the inside on the 1000's, the 1500's and the hotlap's grids.
+- Assetto Corsa: the night lights start to come on while there is still some daylight.
+- Light poles turned to the track, so no part of it is left dark at night.
+- The little jump where the Short 2 link joins the 1500.
+- Yellow and white lines missing on the 1500: the last corner's dashes, the lines across the straight, the south pit exit's edge.
+- Tyre walls as high as the real ones, with their white protectors.
+- Hotlap building: its track side as it is at the track, with lamps lit at night.
 - Assetto Corsa: the kerbs rumble and shake like kerbs.
+- Assetto Corsa: in the rain, the kerbs shed the water but for the dips of the flat ones.
+- Assetto Corsa: brighter start lights, and lit digits you can read by day.
 
 ## 0.8.0
 

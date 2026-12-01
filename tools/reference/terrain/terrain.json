@@ -81,6 +81,11 @@
    "name": "the middle buildings' platform, the pits and the shed",
    "type": "raster",
    "file": "paddock_platform.npz"
+  },
+  {
+   "name": "the jump where the Short 2 link meets the 1500",
+   "type": "raster",
+   "file": "short_2_jump.npz"
   }
  ]
 }
