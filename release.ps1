@@ -1,14 +1,14 @@
 <#
 .SYNOPSIS
-    Prepares a new release of the Techspeed FuelTech Velopark track.
+    Prepares a new release of the Techspeed Velopark track.
 
 .DESCRIPTION
     Updates the version of the track in its sources, source\track: in its README,
     the layout files and the Custom Shaders Patch config. Then builds the three games
     from the sources with the Top Race Editor, and packs and tests
-    build\dist\techspeed_fueltech_velopark_ac.7z for Assetto Corsa,
-    build\dist\techspeed_fueltech_velopark_beamng.zip for BeamNG.drive and
-    build\dist\techspeed_fueltech_velopark_rf2.7z for rFactor 2. Their names are the
+    build\dist\techspeed_velopark_ac.7z for Assetto Corsa,
+    build\dist\techspeed_velopark_beamng.zip for BeamNG.drive and
+    build\dist\techspeed_velopark_rf2.7z for rFactor 2. Their names are the
     same in every version, so a new archive replaces the old one.
 
     Add a "## <version>" section to CHANGELOG.md first: the release
@@ -58,7 +58,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
-$trackName = 'techspeed_fueltech_velopark'
+$trackName = 'techspeed_velopark'
 $noBom = New-Object System.Text.UTF8Encoding($false)
 
 function Update-File {
@@ -125,7 +125,7 @@ if (-not $SkipBuild) {
 
 $today = (Get-Date).ToString('d MMMM yyyy', [Globalization.CultureInfo]::InvariantCulture)
 Update-File (Join-Path $track 'README.md') '(?m)^Version \d+\.\d+\.\d+,' "Version $Version,"
-Update-File $config '(?m)^; Techspeed FuelTech Velopark \d+\.\d+\.\d+' "; Techspeed FuelTech Velopark $Version"
+Update-File $config '(?m)^; Techspeed Velopark \d+\.\d+\.\d+' "; Techspeed Velopark $Version"
 Update-File $config '(?m)^VERSION = \d+\.\d+\.\d+' "VERSION = $Version"
 if ($Version -ne $oldVersion) {
     Update-File $config '(?m)^DATE_RELEASE = .*$' "DATE_RELEASE = $today"

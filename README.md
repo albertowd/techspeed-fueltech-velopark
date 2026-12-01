@@ -1,6 +1,6 @@
-# Techspeed FuelTech Velopark
+# Techspeed Velopark
 
-The Techspeed FuelTech Velopark karting circuit in Nova Santa Rita, Brazil, for Assetto Corsa, BeamNG.drive and rFactor 2: ten layouts, from the 227 m kids track to the 2.5 km endurance layout, on the real ground's heights, with the paddock, the race control tower and the trees round it as they are. Download it from [overtake.gg](https://www.overtake.gg/downloads/techspeed-velopark.31817/) or [GitHub's releases](https://github.com/albertowd/techspeed-fueltech-velopark/releases).
+The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, for Assetto Corsa, BeamNG.drive and rFactor 2: ten layouts, from the 227 m kids track to the 2.5 km endurance layout, on the real ground's heights, with the paddock, the race control tower and the trees round it as they are. Download it from [overtake.gg](https://www.overtake.gg/downloads/techspeed-velopark.31817/) or [GitHub's releases](https://github.com/albertowd/techspeed-velopark/releases).
 
 ## Renders
 
@@ -27,26 +27,26 @@ In the games, from 0.7.0:
 
 | Layout | Length | Direction | Max karts |
 |---|---|---|---|
-| Techspeed FuelTech Velopark 1000 | 1004 m | Clockwise | 24 |
-| Techspeed FuelTech Velopark 1500 | 1517 m | Clockwise | 16 |
-| Techspeed FuelTech Velopark 1500 Amateur | 1477 m | Clockwise | 16 |
-| Techspeed FuelTech Velopark 1500 Short | 1129 m | Clockwise | 16 |
-| Techspeed FuelTech Velopark 1500 Short Amateur | 1090 m | Clockwise | 16 |
-| Techspeed FuelTech Velopark 1500 Short 2 | 1217 m | Clockwise | 16 |
-| Techspeed FuelTech Velopark 1500 Short 2 Amateur | 1180 m | Clockwise | 16 |
-| Techspeed FuelTech Velopark 1500 Hotlap | 1517 m | Clockwise | 36 |
-| Techspeed FuelTech Velopark 2500 | 2541 m | Clockwise | 32 |
-| Techspeed FuelTech Velopark Kids | 227 m | Anticlockwise | 3 |
+| Techspeed Velopark 1000 | 1004 m | Clockwise | 24 |
+| Techspeed Velopark 1500 | 1517 m | Clockwise | 16 |
+| Techspeed Velopark 1500 Amateur | 1477 m | Clockwise | 16 |
+| Techspeed Velopark 1500 Short | 1129 m | Clockwise | 16 |
+| Techspeed Velopark 1500 Short Amateur | 1090 m | Clockwise | 16 |
+| Techspeed Velopark 1500 Short 2 | 1217 m | Clockwise | 16 |
+| Techspeed Velopark 1500 Short 2 Amateur | 1180 m | Clockwise | 16 |
+| Techspeed Velopark 1500 Hotlap | 1517 m | Clockwise | 36 |
+| Techspeed Velopark 2500 | 2541 m | Clockwise | 32 |
+| Techspeed Velopark Kids | 227 m | Anticlockwise | 3 |
 
 The 1500 is the championship layout, with its pits at the centre building. The 1500 Amateur is the rental layout, with the easier inner corners; the 1500 Short turns in onto the S at the first link and skips the northern loop, and the 1500 Short Amateur is the same with the inner corners; the 1500 Short 2 and Short 2 Amateur turn in at the second link instead. The 1500 Hotlap is the 1500 with its pits at the long pit building, starting just before the line so the first full lap is timed. The 2500 joins the 1500 and the 1000, as raced in the 2 to 12 hour races overnight.
 
 ## Download
 
-Download the latest version from [GitHub's releases](https://github.com/albertowd/techspeed-fueltech-velopark/releases) or from its [overtake.gg page](https://www.overtake.gg/downloads/techspeed-velopark.31817/):
+Download the latest version from [GitHub's releases](https://github.com/albertowd/techspeed-velopark/releases) or from its [overtake.gg page](https://www.overtake.gg/downloads/techspeed-velopark.31817/):
 
-- `techspeed_fueltech_velopark_ac.7z` for Assetto Corsa;
-- `techspeed_fueltech_velopark_beamng.zip` for BeamNG.drive;
-- `techspeed_fueltech_velopark_rf2.7z` for rFactor 2 (GitHub only).
+- `techspeed_velopark_ac.7z` for Assetto Corsa;
+- `techspeed_velopark_beamng.zip` for BeamNG.drive;
+- `techspeed_velopark_rf2.7z` for rFactor 2 (GitHub only).
 
 They have the same names in every version, so a new download replaces the old one.
 
@@ -56,7 +56,7 @@ See the [changelog](CHANGELOG.md) for what is new in each version.
 
 ### Assetto Corsa
 
-Unpack the 7z and copy its `techspeed_fueltech_velopark` folder into `assettocorsa/content/tracks`. If you have an older version in a `techspeed_velopark`, `velopark` or `kart_velopark` folder, delete that folder. When updating, delete the old `techspeed_fueltech_velopark` folder first rather than unpacking over it, as some tools skip files of the same size.
+Unpack the 7z and copy its `techspeed_velopark` folder into `assettocorsa/content/tracks`. If you have an older version in a `techspeed_fueltech_velopark`, `velopark` or `kart_velopark` folder, delete that folder. When updating, delete the old `techspeed_velopark` folder first rather than unpacking over it, as some tools skip files of the same size.
 
 Custom Shaders Patch is recommended. It adds the grass, rain effects, the night lights and the live leaderboard on the start gantry. The track still loads without it, and the start lights still work, but those features are missing.
 
@@ -64,11 +64,11 @@ Servers need this same version of the track. The Kids layout must be added to th
 
 ### BeamNG.drive
 
-Drop the zip in BeamNG's `mods` folder as it is, without unzipping it, and pick Techspeed FuelTech Velopark in the level menu. The level is the 1500's track, with every layout's start to choose from, and for each layout a time trial (also in BeamNG's Time Trials) and an AI race against up to 35 karts, from a marker at its start. The start gantry's board shows the layout's best ten laps and the race clock, and its lamps follow the countdown. The floodlights come on at night.
+Drop the zip in BeamNG's `mods` folder as it is, without unzipping it, and pick Techspeed Velopark in the level menu. The level is the 1500's track, with every layout's start to choose from, and for each layout a time trial (also in BeamNG's Time Trials) and an AI race against up to 35 karts, from a marker at its start. The start gantry's board shows the layout's best ten laps and the race clock, and its lamps follow the countdown. The floodlights come on at night.
 
 ### rFactor 2
 
-For now the track runs in rFactor 2's Mod Mode. Unpack the 7z and copy its `techspeed_fueltech_velopark` folder into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick Techspeed FuelTech Velopark. Every layout is there, with its AI lines, pit lane and timing. The start lights on the gantries light one by one and go out at the start, the gantry's board shows the track's and the layout's names, and the floodlights come on at night. When updating, delete the old folder first.
+For now the track runs in rFactor 2's Mod Mode. Unpack the 7z and copy its `techspeed_velopark` folder into `rFactor 2/ModDev/Locations`, then start rFactor 2 in Mod Mode (ModDev) and pick Techspeed Velopark. Every layout is there, with its AI lines, pit lane and timing. The start lights on the gantries light one by one and go out at the start, the gantry's board shows the track's and the layout's names, and the floodlights come on at night. When updating, delete the old folder first.
 
 ## Known limits
 

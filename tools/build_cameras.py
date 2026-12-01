@@ -27,7 +27,7 @@ import kn5io
 from corners import corners
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRACK = 'techspeed_fueltech_velopark'
+TRACK = 'techspeed_velopark'
 AC = os.path.join(ROOT, 'build', 'ac', 'content', 'tracks', TRACK)
 SOURCE = os.path.join(ROOT, 'source', 'track')
 OUT = os.path.join(ROOT, 'build', 'cameras')

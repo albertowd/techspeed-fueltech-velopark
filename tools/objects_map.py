@@ -175,7 +175,7 @@ def main(out):
             label(d, text, x, z, size, colour, bold)
     # the title and the legend
     d.rectangle((0, 0, img.width, 64), fill=(255, 255, 255))
-    d.text((12, 8), 'Techspeed FuelTech Velopark: what stands round the track', fill=(0, 0, 0), font=font(22, True))
+    d.text((12, 8), 'Techspeed Velopark: what stands round the track', fill=(0, 0, 0), font=font(22, True))
     d.text((12, 38), 'Drawn from the Assetto Corsa build by tools/objects_map.py, each thing by its name in the editor; x runs left, z up. '
                      'Trees and grass as background colours.', fill=(60, 60, 60), font=font(12))
     keys = [('grass', 'grass'), ('trees', 'trees'), ('dirt', 'dirt road'), ('water', 'pond'), ('road', 'road'),

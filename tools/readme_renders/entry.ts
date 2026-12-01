@@ -8,7 +8,7 @@ import { layoutViews, overview, type Shot, trackScene, type V3, type View } from
 import { render } from "../../../top-race-editor/src/engine-window/render";
 
 const ROOT = resolve(__dirname, "../..");
-const AC = `${ROOT}/build/ac/content/tracks/techspeed_fueltech_velopark`;
+const AC = `${ROOT}/build/ac/content/tracks/techspeed_velopark`;
 const OUT = `${ROOT}/docs/renders`;
 const SIZE: [number, number] = [1920, 1080];
 const files = {

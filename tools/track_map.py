@@ -11,7 +11,7 @@ from shapely.ops import unary_union
 import kn5io
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRACK = os.path.join(ROOT, 'build', 'ac', 'content', 'tracks', 'techspeed_fueltech_velopark')
+TRACK = os.path.join(ROOT, 'build', 'ac', 'content', 'tracks', 'techspeed_velopark')
 OUT = os.path.join(ROOT, 'docs', 'track_map.png')
 SCALE = 9.            # pixels a metre
 GRASS, ROAD, PADDOCK, PAVING = (196, 214, 170), (150, 150, 150), (178, 172, 160), (206, 200, 186)
@@ -116,7 +116,7 @@ def main(out):
         d.text((x, y), label, font=name_font, fill=KERBS[mat][0], anchor='mm', stroke_width=3, stroke_fill='white')
     # key
     d.rectangle((0, 0, W, 110), fill='white')
-    d.text((20, 14), 'Techspeed FuelTech Velopark: roads and kerbs by name', font=font(30, True), fill=(20, 20, 20))
+    d.text((20, 14), 'Techspeed Velopark: roads and kerbs by name', font=font(30, True), fill=(20, 20, 20))
     d.text((20, 58), 'Roads are the 1ROAD_ meshes of track.kn5 (R17 = 1ROAD_17); kerbs are the 1ROAD_KERB_ meshes of '
                      'track_kerbs.kn5, by their road and number (17.3 = 1ROAD_KERB_E_17_3), as the editor builds them. x runs left, z up.',
            font=font(17), fill=(60, 60, 60))

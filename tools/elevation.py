@@ -53,7 +53,7 @@ SKIP = (412134875, 95507048)             # OpenStreetMap's car circuit and drag 
 OVERPASS = ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter',
             'https://maps.mail.ru/osm/tools/overpass/api/interpreter')
 SURFACE = ('1ROAD_', '1GRASS_0', '1GRASS_PATHS', '1KERB_')   # the meshes that are the ground's top
-UA = 'techspeed-fueltech-velopark-elevation'
+UA = 'techspeed-velopark-elevation'
 SPACINGS = (10, 20, 40, 60, 80, 120)    # metres apart, the points methods interpolates from
 
 

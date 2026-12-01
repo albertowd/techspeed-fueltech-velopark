@@ -2,6 +2,7 @@
 
 ## 0.8.5
 
+- Renamed to Techspeed Velopark, the kart track's own name: delete the old `techspeed_fueltech_velopark` folder (Assetto Corsa, rFactor 2) and `techspeed_fueltech_velopark_beamng.zip` when you update.
 - No small steps where two roads meet.
 - Bends keep the dip on their inside where another road joins them.
 - Only the digits on the fuel station sign light up at night.
@@ -17,6 +18,7 @@
 - Assetto Corsa: the kerbs rumble and shake like kerbs.
 - Assetto Corsa: in the rain, the kerbs shed the water but for the dips of the flat ones.
 - Assetto Corsa: brighter start lights, and lit digits you can read by day.
+- The layouts' pictures are the right way up.
 
 ## 0.8.0
 

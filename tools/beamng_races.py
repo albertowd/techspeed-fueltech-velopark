@@ -116,7 +116,7 @@ def write_cone_sets(out):
         nodes.append({'group': ''})
         tris.append({'group': ''})
         parts['cone_' + name] = {
-            'information': {'authors': 'Techspeed FuelTech Velopark', 'name': 'Techspeed FuelTech Velopark cones (%s)' % name},
+            'information': {'authors': 'Techspeed Velopark', 'name': 'Techspeed Velopark cones (%s)' % name},
             'slotType': 'cone',
             'flexbodies': flex,
             'refNodes': [['ref:', 'back:', 'left:', 'up:'], ['k0_2r', 'k0_1r', 'k0_2l', 'k0_3'] if feet else ['b0_3', 'b0_0', 'b0_2', 'b0_1']],
@@ -133,15 +133,15 @@ def write_cone_sets(out):
         json.dump({'format': 2, 'mainPartName': 'cones', 'model': 'cones', 'vars': {},
                    'parts': {'cone': 'cone_' + name, 'paint_design': 'cone_skin_single'}},
                   open(os.path.join(folder, name + '.pc'), 'w'), indent=1)
-    json.dump(parts, open(os.path.join(folder, 'techspeed_fueltech_velopark_cones.jbeam'), 'w'), indent=1)
+    json.dump(parts, open(os.path.join(folder, 'techspeed_velopark_cones.jbeam'), 'w'), indent=1)
     if meshes:
-        boards_dae(os.path.join(folder, 'techspeed_fueltech_velopark_boards.dae'), meshes)
-        Image.open(io.BytesIO(BOARD_TEXTURE)).convert('RGB').save(os.path.join(folder, 'techspeed_fueltech_velopark_boards.png'))
+        boards_dae(os.path.join(folder, 'techspeed_velopark_boards.dae'), meshes)
+        Image.open(io.BytesIO(BOARD_TEXTURE)).convert('RGB').save(os.path.join(folder, 'techspeed_velopark_boards.png'))
         json.dump({'tsvp_marker_boards': {'name': 'tsvp_marker_boards', 'mapTo': 'tsvp_marker_boards', 'class': 'Material',
-                                          'persistentId': str(uuid.uuid5(uuid.NAMESPACE_URL, 'techspeed_fueltech_velopark/boards')), 'version': 1.5,
-                                          'Stages': [{'baseColorMap': '/vehicles/cones/techspeed_fueltech_velopark_boards.png',
+                                          'persistentId': str(uuid.uuid5(uuid.NAMESPACE_URL, 'techspeed_velopark/boards')), 'version': 1.5,
+                                          'Stages': [{'baseColorMap': '/vehicles/cones/techspeed_velopark_boards.png',
                                                       'roughnessFactor': .8, 'metallicFactor': 0.}, {}, {}, {}]}},
-                  open(os.path.join(folder, 'techspeed_fueltech_velopark_boards.materials.json'), 'w'), indent=1)
+                  open(os.path.join(folder, 'techspeed_velopark_boards.materials.json'), 'w'), indent=1)
     CONE_SETS.clear()
     return folder
 

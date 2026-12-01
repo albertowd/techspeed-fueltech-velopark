@@ -2,15 +2,15 @@
 
     python tools/build_tracks.py [ac] [beamng] [--layout vp_1500] [--pack] [--install] [--all]
 
-    ac        build/ac/content/tracks/techspeed_fueltech_velopark: each track/models/<name>.glb (as
+    ac        build/ac/content/tracks/techspeed_velopark: each track/models/<name>.glb (as
               tools/build_models.py makes them) as <name>.kn5, with source/track copied beside them (the
               layouts' AI lines as track/ac has them), each layout's model list (models_<layout>.ini) as
               track.json lists its models, and the Custom Shaders Patch config
               made from AC's own settings there and the track's lights and screens (tools/ac_lights.py)
-    beamng    build/beamng/levels/techspeed_fueltech_velopark, from track/models and the source as
+    beamng    build/beamng/levels/techspeed_velopark, from track/models and the source as
               tools/export_beamng.py makes it: one layout (--layout, vp_1500 by default), unpacked, to
               try from BeamNG's mods/unpacked; --pack also packs
-              build/dist/techspeed_fueltech_velopark_beamng.zip
+              build/dist/techspeed_velopark_beamng.zip
     neither   both
 
 Only what changed since the last build is made again: a model whose .glb or textures are as
@@ -31,7 +31,7 @@ import kn5tree
 import materials
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRACK = 'techspeed_fueltech_velopark'
+TRACK = 'techspeed_velopark'
 SOURCE = os.path.join(ROOT, 'source')
 MADE = os.path.join(ROOT, 'track')             # (what the model steps make: track/models; AC's files they change, track/ac)
 BUILD = os.path.join(ROOT, 'build')

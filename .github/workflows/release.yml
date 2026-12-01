@@ -1,8 +1,8 @@
 name: Release
 
 # Builds the track from its sources with the Top Race Editor (its release's app, EDITOR_VERSION), on main and on releases
-# only: techspeed_fueltech_velopark_ac.7z for Assetto Corsa (for overtake.gg), techspeed_fueltech_velopark_beamng.zip for
-# BeamNG.drive and techspeed_fueltech_velopark_rf2.7z for rFactor 2 (its location, for ModDev's Locations).
+# only: techspeed_velopark_ac.7z for Assetto Corsa (for overtake.gg), techspeed_velopark_beamng.zip for
+# BeamNG.drive and techspeed_velopark_rf2.7z for rFactor 2 (its location, for ModDev's Locations).
 #
 # A tag like v0.7.0 pushed, of a commit on main: the archives attached to a GitHub release, with that version's CHANGELOG
 # section as its notes. A push to main that changes the track, or run by hand on main (Actions, Release, Run workflow): the
@@ -29,7 +29,7 @@ permissions:
 
 env:
   # the editor that builds the track: a release of albertowd/top-race-editor
-  EDITOR_VERSION: v0.2.0
+  EDITOR_VERSION: v0.2.1
 
 jobs:
   # whether there is anything to build: on main and on releases only
@@ -123,14 +123,14 @@ jobs:
         run: |
           set -e
           # (7z: a third smaller than a zip, the GMTs' vertices and faces packing well)
-          (cd build/rf2/Locations && 7z a -t7z -mx=9 ../../dist/techspeed_fueltech_velopark_rf2.7z techspeed_fueltech_velopark > /dev/null)
-          7z t build/dist/techspeed_fueltech_velopark_rf2.7z > /dev/null
+          (cd build/rf2/Locations && 7z a -t7z -mx=9 ../../dist/techspeed_velopark_rf2.7z techspeed_velopark > /dev/null)
+          7z t build/dist/techspeed_velopark_rf2.7z > /dev/null
           ls -la build/dist
 
       - uses: actions/upload-artifact@v4
         if: github.ref_type != 'tag'
         with:
-          name: techspeed_fueltech_velopark
+          name: techspeed_velopark
           path: build/dist/*
           retention-days: 14
 
@@ -140,6 +140,6 @@ jobs:
           name: ${{ steps.version.outputs.version }}
           body_path: notes.md
           files: |
-            build/dist/techspeed_fueltech_velopark_ac.7z
-            build/dist/techspeed_fueltech_velopark_beamng.zip
-            build/dist/techspeed_fueltech_velopark_rf2.7z
+            build/dist/techspeed_velopark_ac.7z
+            build/dist/techspeed_velopark_beamng.zip
+            build/dist/techspeed_velopark_rf2.7z

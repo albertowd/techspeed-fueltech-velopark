@@ -1,12 +1,12 @@
-Title: Techspeed FuelTech Velopark
+Title: Techspeed Velopark
 Version: 0.8.0
-Tag line: The Techspeed FuelTech Velopark kart circuit in Nova Santa Rita, Brazil, with 10 layouts and a live start gantry.
+Tag line: The Techspeed Velopark kart circuit in Nova Santa Rita, Brazil, with 10 layouts and a live start gantry.
 
 ----- paste everything below into the description -----
 
-[HEADING=1]Techspeed FuelTech Velopark[/HEADING]
+[HEADING=1]Techspeed Velopark[/HEADING]
 
-The Techspeed FuelTech Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts. Ten layouts, from a 227 m kids track to a 2.5 km endurance layout, on ground traced from satellite imagery.
+The Techspeed Velopark karting circuit in Nova Santa Rita, Brazil, built for go-karts. Ten layouts, from a 227 m kids track to a 2.5 km endurance layout, on ground traced from satellite imagery.
 
 [SCREENSHOT: ../docs/screens/ac/1-grid-night.jpg]
 
@@ -16,16 +16,16 @@ The Techspeed FuelTech Velopark karting circuit in Nova Santa Rita, Brazil, buil
 
 [TABLE]
 [TR][TH]Layout[/TH][TH]Length[/TH][TH]Direction[/TH][TH]Max karts[/TH][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1000[/TD][TD]1004 m[/TD][TD]Clockwise[/TD][TD]24[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500 Amateur[/TD][TD]1477 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500 Short[/TD][TD]1129 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500 Short Amateur[/TD][TD]1090 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500 Short 2[/TD][TD]1217 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500 Short 2 Amateur[/TD][TD]1180 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 1500 Hotlap[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark 2500[/TD][TD]2541 m[/TD][TD]Clockwise[/TD][TD]32[/TD][/TR]
-[TR][TD]Techspeed FuelTech Velopark Kids[/TD][TD]227 m[/TD][TD]Anticlockwise[/TD][TD]3[/TD][/TR]
+[TR][TD]Techspeed Velopark 1000[/TD][TD]1004 m[/TD][TD]Clockwise[/TD][TD]24[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Amateur[/TD][TD]1477 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short[/TD][TD]1129 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short Amateur[/TD][TD]1090 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short 2[/TD][TD]1217 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Short 2 Amateur[/TD][TD]1180 m[/TD][TD]Clockwise[/TD][TD]16[/TD][/TR]
+[TR][TD]Techspeed Velopark 1500 Hotlap[/TD][TD]1517 m[/TD][TD]Clockwise[/TD][TD]36[/TD][/TR]
+[TR][TD]Techspeed Velopark 2500[/TD][TD]2541 m[/TD][TD]Clockwise[/TD][TD]32[/TD][/TR]
+[TR][TD]Techspeed Velopark Kids[/TD][TD]227 m[/TD][TD]Anticlockwise[/TD][TD]3[/TD][/TR]
 [/TABLE]
 
 [LIST]
@@ -63,7 +63,7 @@ Custom Shaders Patch is recommended. It adds the grass, rain effects, night ligh
 
 [HEADING=2]Installing[/HEADING]
 
-Copy the [B]techspeed_fueltech_velopark[/B] folder into [B]assettocorsa/content/tracks[/B]. If you have an older version in a [B]techspeed_velopark[/B], [B]velopark[/B] or [B]kart_velopark[/B] folder, delete that folder.
+Copy the [B]techspeed_velopark[/B] folder into [B]assettocorsa/content/tracks[/B]. If you have an older version in a [B]techspeed_fueltech_velopark[/B], [B]velopark[/B] or [B]kart_velopark[/B] folder, delete that folder.
 
 Servers need this same version of the track. The Kids layout must be added to the server as its own layout.
 

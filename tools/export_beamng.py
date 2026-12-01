@@ -3,10 +3,10 @@
     python tools/export_beamng.py [layout] [track folder] [--no-pack]
 
 Takes the models one layout loads (vp_1500 by default) from the Assetto Corsa build,
-build/ac/content/tracks/techspeed_fueltech_velopark,
-and writes build/beamng/levels/techspeed_fueltech_velopark with the meshes as Collada shapes, their
+build/ac/content/tracks/techspeed_velopark,
+and writes build/beamng/levels/techspeed_velopark with the meshes as Collada shapes, their
 textures and materials, and the level's objects, then packs it as
-build/dist/techspeed_fueltech_velopark_beamng.zip, beside the Assetto Corsa archive, to drop in BeamNG's mods
+build/dist/techspeed_velopark_beamng.zip, beside the Assetto Corsa archive, to drop in BeamNG's mods
 folder. release.ps1 runs it through build_tracks.py. Only the models that changed since the
 last run are written again; --no-pack leaves out the zip, to run the level unpacked from
 BeamNG's mods/unpacked folder.
@@ -39,7 +39,7 @@ import beamng_races
 import kn5io
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEVEL = 'techspeed_fueltech_velopark'
+LEVEL = 'techspeed_velopark'
 # AC's surface keys, from the start of a physics mesh's name, as BeamNG ground models
 GROUND = {'ROAD': 'ASPHALT', 'GRASS': 'VELOPARK_GRASS', 'KERB': 'RUMBLE_STRIP', 'SAND': 'SAND', 'GRAVEL': 'GRAVEL',
           'WALL': 'ASPHALT', 'PIT': 'ASPHALT', 'TREE': 'WOOD'}
@@ -1115,7 +1115,7 @@ def export(layout, track, out=None, pack=True):
             continue
         at, fwd = start
         lui = json.load(open(os.path.join(track, 'ui', lay, 'ui_track.json'), encoding='utf-8'))
-        title = re.sub(r'^Techspeed FuelTech Velopark\s*', '', lui.get('name', lay)) or lay
+        title = re.sub(r'^Techspeed Velopark\s*', '', lui.get('name', lay)) or lay
         spawns.append(('spawn_' + lay, title, at, fwd[:2]))
         gates = []
         while 'AC_TIME_%d_L' % len(gates) in found and 'AC_TIME_%d_R' % len(gates) in found:
@@ -1124,7 +1124,7 @@ def export(layout, track, out=None, pack=True):
         if gates and 'hotlap' not in lay:
             # the car's front a metre on from where AC puts the kart
             path, length = beamng_races.race_path(line, sides, gates, (at + fwd, fwd), hotlap or start, on_road, LIFT)
-            races.append(dict(layout=lay, title='Techspeed FuelTech Velopark ' + title, description=lui.get('description', ''),
+            races.append(dict(layout=lay, title='Techspeed Velopark ' + title, description=lui.get('description', ''),
                               author=lui.get('author', ''), path=path, length=length,
                               trigger=(at + (0, 0, LIFT), fwd), preview=os.path.join(level, 'spawn_%s_preview.jpg' % lay),
                               cones=[on_ground(c) for c in lay_cones], boards=lay_boards,
@@ -1189,7 +1189,7 @@ def export(layout, track, out=None, pack=True):
     for f in os.listdir(level):
         if f.startswith('spawn_') and f.endswith('_preview.jpg') and f[:-len('_preview.jpg')] not in [x[0] for x in spawns]:
             os.remove(os.path.join(level, f))
-    json.dump({'title': 'Techspeed FuelTech Velopark', 'description': ui.get('description', ''), 'authors': ui.get('author', ''),
+    json.dump({'title': 'Techspeed Velopark', 'description': ui.get('description', ''), 'authors': ui.get('author', ''),
                'previews': ['%s_preview.png' % LEVEL], 'size': [1024, 1024], 'country': ui.get('country', ''),
                # a kart track has no road traffic, and BeamNG's freeroam fills any level with it
                # unless told so: the road network is for the map and the AI of the cars one picks
@@ -1209,7 +1209,7 @@ def export(layout, track, out=None, pack=True):
     dist = os.path.join(os.path.dirname(out), 'dist')
     os.makedirs(dist, exist_ok=True)
     # no version in its name (BeamNG's rule: letters, digits, - and _), so a new one replaces the old
-    zip_path = os.path.join(dist, 'techspeed_fueltech_velopark_beamng.zip')
+    zip_path = os.path.join(dist, 'techspeed_velopark_beamng.zip')
     # every file dated now: BeamNG keeps the shapes it converted (its temp folder) while they are
     # newer than the zip's, so a shape this build kept as it was, from before the last time it was
     # converted, would go on showing the old one, with materials that may be gone
